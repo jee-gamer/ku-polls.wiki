@@ -1,5 +1,3 @@
-# KU Polls Project Plan 
-
 ## Statement of Work
 
 The project will produce a web application for conducting polls and surveys that satisfies 
