@@ -1,5 +1,5 @@
 Welcome to the ku-polls wiki!
 
-[Vision]() <br>
-[Requirements]() <br>
-[Project Plan]() <br>
+- [Vision Statement](../../wiki/Vision%20Statement)
+- [Requirements](../../wiki/Requirements)
+- [Project Plan](../../wiki/Project%20Plan)
