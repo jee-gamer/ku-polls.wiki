@@ -1,5 +1,5 @@
 Welcome to the ku-polls wiki!
 
-[Vision]()
+[Vision]()\n
 [Requirements]()
 [Project Plan]()
