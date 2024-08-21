@@ -1,8 +1,5 @@
 # KU Polls Project Plan 
 
-Author:  Fatalai Jon    
-Revised: 18 Aug 2024
-
 ## Statement of Work
 
 The project will produce a web application for conducting polls and surveys that satisfies 
