@@ -5,3 +5,4 @@ Welcome to the ku-polls wiki!
 - [Project Plan](../wiki/Project%20Plan)
 
 - [Iteration 1 Plan](../wiki/Iteration%201%20Plan)
+- [Iteration 2 Plan](../wiki/Iteration%202%20Plan)
