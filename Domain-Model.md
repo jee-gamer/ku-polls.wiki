@@ -5,4 +5,4 @@
 ![image](https://github.com/user-attachments/assets/21b4f5d2-3cc0-4a53-aa02-fa62eb40aa60)
 ### Example python code to  for "count(choice: Choice)"
 def votes(choice: Choice) -> int:
-    return Vote.objects.filter(question=question_id).count()
+    return Vote.objects.filter(ques).count(Choice=choice.id)
