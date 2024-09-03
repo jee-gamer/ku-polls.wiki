@@ -3,6 +3,6 @@
 
 ## Iteration 3 Domain Model
 ![image](https://github.com/user-attachments/assets/4665a0ee-b831-4bc2-9463-8af0473b1871)
-###Example python code to  for "count(choice: Choice)"
+### Example python code to  for "count(choice: Choice)"
 def votes(choice: Choice) -> int:
     return Vote.objects.filter(question=question_id).count()
