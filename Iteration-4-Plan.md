@@ -12,7 +12,7 @@ Make the app require login to be able to vote. The user will be able to vote onl
 1. Display all available polls sorted by date newest to oldest
 
 ## Acceptance Criteria
-The application works without error.
-Github Action automatically run tests that passes.
-Readme.Md is finished
-Release is made
+1. The application works without error.
+2. Github Action automatically run tests that passes.
+3. Readme.Md is finished
+4. Release is made
