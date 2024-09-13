@@ -4,6 +4,8 @@ Welcome to the ku-polls wiki!
 - [Requirements](../wiki/Requirements)
 - [Project Plan](../wiki/Project%20Plan)
 
+- [How to use](../wiki/How%20to%20use)
+
 - [Iteration 1 Plan](../wiki/Iteration%201%20Plan)
 - [Iteration 2 Plan](../wiki/Iteration%202%20Plan)
 - [Iteration 3 Plan](../wiki/Iteration%203%20Plan)
